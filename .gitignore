@@ -1,0 +1,16 @@
+# Secrets — never commit
+.env
+*.env
+*token*
+*secret*
+credentials*
+
+# Build intermediates
+**/audio/*.wav
+**/frames/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Large renders (keep scene MP4s; full episode can be rebuilt)
+episodes/*/episode*-full.mp4
